@@ -387,13 +387,13 @@ button {
   line-height: 1.05;
   letter-spacing: -0.055em;
 }
-.hero-dove {
+.hero-eagle {
   position: absolute;
   z-index: 2;
   top: 50%;
-  left: -175px;
-  width: 190px;
-  height: 150px;
+  left: -300px;
+  width: 360px;
+  height: 270px;
   object-fit: contain;
   pointer-events: none;
   transform: translateY(-48%);
@@ -1685,10 +1685,10 @@ button {
   .hero-title-wrap {
     padding-right: 18px;
   }
-  .hero-dove {
-    left: -54px;
-    width: 92px;
-    height: 64px;
+  .hero-eagle {
+    left: -112px;
+    width: 180px;
+    height: 128px;
     transform: translateY(-58%);
   }
   .hero-subtitle {

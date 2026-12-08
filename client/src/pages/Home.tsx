@@ -207,8 +207,8 @@ export default function Home() {
             <div className="hero-title-wrap">
               <h1>A Fé É o Firme Fundamento</h1>
               <img
-                className="hero-dove"
-                src={`${import.meta.env.BASE_URL}dove-outline.png`}
+                className="hero-eagle"
+                src={`${import.meta.env.BASE_URL}eagle-outline.png`}
                 alt=""
                 aria-hidden="true"
               />
