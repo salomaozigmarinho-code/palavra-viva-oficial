@@ -391,7 +391,7 @@ button {
   position: absolute;
   z-index: 2;
   top: 50%;
-  left: -300px;
+  left: -210px;
   width: 360px;
   height: 270px;
   object-fit: contain;
@@ -1686,9 +1686,9 @@ button {
     padding-right: 18px;
   }
   .hero-eagle {
-    left: -112px;
-    width: 180px;
-    height: 128px;
+    left: -65px;
+    width: 200px;
+    height: 145px;
     transform: translateY(-58%);
   }
   .hero-subtitle {
